@@ -2,9 +2,9 @@
 Contributors: patternswp, codersantosh
 Tags: login customization, frontend dashboard, white label, branding
 Requires at least: 7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.0.6
+Stable tag: 1.0.7
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -102,6 +102,9 @@ Yes. Settings are stored per site. Network administrators can reach each site's 
 13. Frontend - Login page with own logo
 
 == Changelog ==
+
+= 1.0.7 =
+* Updated: Tested up to WordPress 7.2.
 
 = 1.0.6 =
 * Added: Tested up to WordPress 7.1

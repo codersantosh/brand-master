@@ -2,7 +2,7 @@
 
 > Elevate your brand by customizing WordPress login pages and introducing a sleek frontend dashboard for users with Brand Master.
 
-**Version:** 1.0.6
+**Version:** 1.0.7
 **Requires at least:** WordPress 7.0 / PHP 8.3
 **Tested up to:** WordPress 7.1
 **License:** GPLv2 or later
