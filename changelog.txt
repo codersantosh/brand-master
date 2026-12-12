@@ -1,5 +1,9 @@
 == Changelog ==
 
+= 1.0.7 =
+* Updated: Tested up to WordPress 7.2.
+
+
 = 1.0.6 =
 * Added: Tested up to WordPress 7.1
 * Fixed: Removed the duplicate Tested up to plugin header for WordPress.org compatibility
