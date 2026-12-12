@@ -20,7 +20,7 @@ if ( $argc < 3 || $argc > 4 ) {
 $expected_version   = $argv[1];
 $expected_php       = '8.3';
 $expected_wordpress = '7.0';
-$expected_tested    = '7.1';
+$expected_tested    = '7.2';
 $bundle             = rtrim( $argv[2], '/\\' );
 $project_root       = rtrim( $argv[3] ?? getcwd(), '/\\' );
 $errors             = array();
