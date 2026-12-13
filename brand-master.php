@@ -11,7 +11,7 @@
  * Description:       Brand Master enhances WordPress site customization by allowing you to personalize login pages and introduce a sleek frontend dashboard for users. Elevate your brand with complete control over the user experience.
  * Requires at least: 7.0
  * Requires PHP:       8.3
- * Version:           1.0.6
+ * Version:           1.0.7
  * Author:            patternswp
  * Author URI:        https://patternswp.com
  * License:           GPL-2.0+
@@ -34,7 +34,7 @@ if ( ! defined( 'WPINC' ) ) {
  */
 define( 'BRAND_MASTER_PATH', plugin_dir_path( __FILE__ ) );
 define( 'BRAND_MASTER_URL', plugin_dir_url( __FILE__ ) );
-define( 'BRAND_MASTER_VERSION', '1.0.6' );
+define( 'BRAND_MASTER_VERSION', '1.0.7' );
 define( 'BRAND_MASTER_PLUGIN_NAME', 'brand-master' );
 define( 'BRAND_MASTER_OPTION_NAME', 'brand_master_options' );
 
